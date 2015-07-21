@@ -24,5 +24,3 @@ This will comment out any information you want on your task list.
     Active
 
 These commands will decide whether or not the Auto-Player will click and use abilities. 
-
-**Options**
