@@ -28,7 +28,7 @@ A whole number is the most effecient number for the auto-player as it only has t
     25, 200, -1
     BuyAllUpgrades
 
-    // Start progressing Lilin
+    // Start progressing Lilin, do not wait for gold and after levelling, verify Lilin is 100. Same again with 2300.
     31, 1, -1
     31, 10, 0
     31, 25, 1
