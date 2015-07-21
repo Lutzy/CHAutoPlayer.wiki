@@ -1,4 +1,4 @@
-    **Problem:** Numbers aren't being read properly.
+    Problem: Numbers aren't being read properly.
 
-    **Solution:** Enlarge the window size vertically
+    Solution: Enlarge the window size vertically
 
