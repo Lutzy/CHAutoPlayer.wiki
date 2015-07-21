@@ -27,24 +27,40 @@
 >13, 200, -1
 
 >14, 200, -1
+
 >15, 200, -1
+
 >16, 200, -1
+
 >17, 200, -1
+
 >19, 200, -1
+
 >20, 200, -1
+
 >22, 200, -1
+
 >23, 200, -1
+
 >24, 200, -1
+
 >25, 200, -1
+
 >BuyAllUpgrades
 
 >// Start progressing Lilin and go Active
 >31, 1, -1
+
 >31, 10, 0
+
 >31, 25, 1
+
 >31, 50, 2
+
 >31, 100, 3, false, true
+
 >31, 2300, -1, false, true
 
 >// Time to ascend Lilin reached 1500)
+
 >Ascend
