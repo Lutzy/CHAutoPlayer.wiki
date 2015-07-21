@@ -9,6 +9,8 @@ Hero ID
 
 -1 means not to buy any upgrades. 0, 1, 2 and 3 would equal the amount of upgrades you want. 
 
+The variable "Wait" tells the player to wait until enough gold has been acquired before purchasing all specified levels at once. 
+
 **Commands**
 
 **Options**
