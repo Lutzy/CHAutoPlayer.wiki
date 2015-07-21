@@ -16,4 +16,13 @@ This will auto-salvage and then ascend. It will then click a clickable and trave
     BuyAllUpgrades
 The autoplayer will travel to the bottom and press the buy all upgrades button. This can be quicker then using the individual upgrade variable if the button is near the hero you're levelling as each command requires time to use.
 
+    //
+This will comment out any information you want on your task list.
+
+    Idle
+
+    Active
+
+These commands will decide whether or not the Auto-Player will click and use abilities. 
+
 **Options**
