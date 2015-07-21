@@ -24,3 +24,9 @@ This will comment out any information you want on your task list.
     Active
 
 These commands will decide whether or not the Auto-Player will click and use abilities. 
+
+**Settings**
+
+    Max Run (Default Value: 55)
+
+This option means that each run will last 55 minutes (average runs vary a lot but usually last 40~ minutes) then the program will ascend even if it hasn't met its goal. Useful for doing a deep runs when set to a higher value that require extra ascensions to get deeper and deeper progression throughout the day/night.
