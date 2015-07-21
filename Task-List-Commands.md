@@ -1,7 +1,5 @@
 **Variables**
 
-Hero ID
-
     0, 200, -1
 0 is equal to the first hero which is Cid. 25 would be Frost Leaf.
 
