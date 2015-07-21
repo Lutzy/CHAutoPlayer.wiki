@@ -1,1 +1,1 @@
-Welcome to the CHAutoPlayer wiki!
+Welcome to the Clicker Heroes Auto Player wiki!
