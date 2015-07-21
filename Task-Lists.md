@@ -1,6 +1,6 @@
 **Late-Game Task List**, this will level all-DPS-Skill heroes up to level 200 
 
-(A whole number is the most effecient number for the auto-player as it only has to click once or twice. Precise numbers (like 123) require a few extra clicks which can add a second onto each level making it a bit slower.
+A whole number is the most effecient number for the auto-player as it only has to click once or twice. Precise numbers (like 123) require a few extra clicks which can add a second onto each level making it a bit slower.
 
     //This can be Idle
     Active
