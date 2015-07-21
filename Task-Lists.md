@@ -1,4 +1,6 @@
-**Late-Game Task List**, this will level all-DPS-Skill heroes up to level 200 (this is the most efficient number the auto-player can click to, any multiple number combination such as 234 requires the program to click more than once.) 
+**Late-Game Task List**, this will level all-DPS-Skill heroes up to level 200* 
+
+*(this is the most efficient number the auto-player can click to, any multiple number combination such as 234 requires the program to click more than once.) 
 
     //This can be Idle
     Active
