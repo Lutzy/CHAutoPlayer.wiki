@@ -1,4 +1,4 @@
-**Late-Game Task List**, this will level all-DPS-Skill heroes up to level 200 
+**Late-Game Task List**, this will level all-DPS-Skill heroes up to level 200, proceed to Lilin, then ascend once Lilin is level 2300
 
 A whole number is the most effecient number for the auto-player as it only has to click once or twice. Precise numbers (like 123) require a few extra clicks which can add a second onto each level making it a bit slower.
 
@@ -28,7 +28,7 @@ A whole number is the most effecient number for the auto-player as it only has t
     25, 200, -1
     BuyAllUpgrades
 
-    // Start progressing Lilin and go Active
+    // Start progressing Lilin
     31, 1, -1
     31, 10, 0
     31, 25, 1
@@ -36,5 +36,5 @@ A whole number is the most effecient number for the auto-player as it only has t
     31, 100, 3, false, true
     31, 2300, -1, false, true
 
-    // Time to ascend Lilin reached 1500)
+    // Time to ascend Lilin reached 2300)
     Ascend
