@@ -76,7 +76,7 @@ A whole number is the most effecient number for the auto-player as it only has t
     34, 200, -1,
     BuyAllUpgrades
 
-    //Start Progressing Astraea
+    //Start Progressing Astraea to Level 2300
     34, 2300, -1, false, true
 
     // Time to ascend Astraea reached 2300)
