@@ -46,7 +46,7 @@ A whole number is the most effecient number for the auto-player as it only has t
     0, 25, 1 Buy two upgrades on Cid after levelling her to level 25
 
 
-Idle Late Game
+**Idle End Game Astraea**
 
     //This can be Active
     Idle
@@ -76,8 +76,8 @@ Idle Late Game
     34, 200, -1,
     BuyAllUpgrades
 
-    //Start Progressing Astarea
+    //Start Progressing Astraea
     34, 2300, -1, false, true
 
-    // Time to ascend Lilin reached 2300)
+    // Time to ascend Astraea reached 2300)
     Ascend
