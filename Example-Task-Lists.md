@@ -5,8 +5,9 @@ A whole number is the most effecient number for the auto-player as it only has t
     //This can be Idle
     Active
 
-    // Level important low level ancients and get upgrades
-    0, 200, -1
+    // Level important low level heroes and get upgrades
+
+    0, 200, -1 
     1, 200, -1
     2, 200, -1
     4, 200, -1
@@ -38,3 +39,8 @@ A whole number is the most effecient number for the auto-player as it only has t
 
     // Time to ascend Lilin reached 2300)
     Ascend
+
+0 corresponds to the hero, this would be Cid. 200 Levels and buy all upgrades. Setting to 0, 1, 2 or 3 will allow you to customise what upgrades you want.
+
+    Example:
+    0, 25, 1 Buy two upgrades on Cid after levelling her to level 25
