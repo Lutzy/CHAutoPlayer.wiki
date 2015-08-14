@@ -44,3 +44,40 @@ A whole number is the most effecient number for the auto-player as it only has t
 
     Example:
     0, 25, 1 Buy two upgrades on Cid after levelling her to level 25
+
+
+Idle Late Game
+
+    //This can be Active
+    Idle
+
+    // Level important low level heroes and get upgrades
+
+    0, 200, -1 
+    1, 200, -1
+    2, 200, -1
+    4, 200, -1
+    5, 200, -1
+    7, 200, -1
+    9, 200, -1
+    11, 200, -1
+    12, 200, -1
+    13, 200, -1
+    14, 200, -1
+    15, 200, -1
+    16, 200, -1
+    17, 200, -1
+    19, 200, -1
+    20, 200, -1
+    22, 200, -1
+    23, 200, -1
+    24, 200, -1
+    25, 200, -1
+    34, 200, -1,
+    BuyAllUpgrades
+
+    //Start Progressing Astarea
+    34, 2300, -1, false, true
+
+    // Time to ascend Lilin reached 2300)
+    Ascend
