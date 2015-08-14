@@ -73,7 +73,7 @@ A whole number is the most effecient number for the auto-player as it only has t
     23, 200, -1
     24, 200, -1
     25, 200, -1
-    34, 200, -1,
+    34, 200, -1
     BuyAllUpgrades
 
     //Start Progressing Astraea to Level 2300. Don't wait for gold to buy all levels (false) & verify his level (true)
