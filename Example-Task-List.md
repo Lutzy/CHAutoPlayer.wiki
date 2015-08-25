@@ -5,10 +5,10 @@ A whole number is the most effecient number for the auto-player as it only has t
     //This can be Idle
     Active
 
-    // Level important low level heroes and get upgrades
+    // Level important Heroes to level 200 and get ALL UPGRADES at the end
 
-    0, 200, -1 
-    1, 200, -1
+    0, 200, -1 //Cid
+    1, 200, -1 //Treebeast
     2, 200, -1
     4, 200, -1
     5, 200, -1
@@ -26,12 +26,12 @@ A whole number is the most effecient number for the auto-player as it only has t
     22, 200, -1
     23, 200, -1
     24, 200, -1
-    25, 200, -1
+    25, 200, -1 //FrostLeaf
     BuyAllUpgrades
 
     // Start progressing Lilin, do not wait for gold and after levelling, verify Lilin is 100. Same again with 2300.
     31, 1, -1
-    31, 10, 0
+    31, 10, 0 //On Lilin, Buy 10 levels and 1 upgrade
     31, 25, 1
     31, 50, 2
     31, 100, 3, false, true
@@ -53,8 +53,8 @@ A whole number is the most effecient number for the auto-player as it only has t
 
     // Level important low level heroes and get upgrades
 
-    0, 200, -1 
-    1, 200, -1
+    0, 200, -1 //Cid
+    1, 200, -1 //Treebeast
     2, 200, -1
     4, 200, -1
     5, 200, -1
@@ -73,7 +73,7 @@ A whole number is the most effecient number for the auto-player as it only has t
     23, 200, -1
     24, 200, -1
     25, 200, -1
-    34, 200, -1
+    34, 200, -1 //Astraea, since this script is designed for very end game you can add Ast here to reduce upgrade timing
     BuyAllUpgrades
 
     //Start Progressing Astraea to Level 2300. Don't wait for gold to buy all levels (false) & verify his level (true)
